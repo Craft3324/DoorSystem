@@ -58,22 +58,7 @@ static int get_current_date(char *date_buffer, size_t buffer_size)
 
 static void wait_three_seconds(void)
 {
-    clock_t start_time;
-    clock_t current_time;
-
-    // clock() makes it so the wait works without OS-specific libraries. It's a simple but inefficient "busy-wait" and consumes CPU time.
-    start_time = clock();
-    if (start_time == (clock_t)-1) {
-        return;
-    }
-
-    do {
-        current_time = clock();
-        if (current_time == (clock_t)-1) {
-            return;
-        }
-    } while ((double)(current_time - start_time) /
-             (double)CLOCKS_PER_SEC < 3.0);
+    Sleep(3000);
 }
 
 int access_system_init(AccessSystem *system)
