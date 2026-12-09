@@ -6,12 +6,12 @@ A simple access control system written in C. The program simulates a card reader
 
 - Open the door remotely.
 - List all registered cards.
-- Add new cards
-- Grant or revoke card authorization.
+- Add new cards.
+- Grant or revoke card authorisation.
 - Scan cards to check access.
 - Show access status using a green or red lamp.
 
-Each card has a card number, authorization status, and registration date.
+Each card has a card number, authorisation status, and registration date.
 
 ## Build and Run
 
